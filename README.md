@@ -8,3 +8,4 @@ Application de gestion de contacts personnels.
 - Rechercher un contact
 - Supprimer un contact
 - Modifier un contact
+- Exporter les contacts
