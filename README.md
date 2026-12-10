@@ -7,3 +7,4 @@ Application de gestion de contacts personnels.
 - Ajouter un contact
 - Rechercher un contact
 - Supprimer un contact
+- Modifier un contact
